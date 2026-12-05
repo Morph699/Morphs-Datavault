@@ -1,4 +1,5 @@
-<img width="1280" height="720" alt="DataVault" src="https://github.com/user-attachments/assets/57d703ed-3458-495a-907f-6927072fb14b" />
+
+<img width="896" height="377" alt="image" src="https://github.com/user-attachments/assets/37bfd71d-b3de-4d59-a391-9319d218fb01" />
 
 ### **Morphs DataVault v2.3**
 *Air-Gapped, Zero-Knowledge Personal Cryptographic Safe*
